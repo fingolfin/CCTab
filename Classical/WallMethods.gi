@@ -39,7 +39,7 @@ BindGlobal( "WALL_FormOfClassicalGroup", function( G )
   local frm, F, K, conformal, quad;
   conformal := false;
   # only matrices over finite fields (e.g. not SL(2, Integers mod 4))
-  if not IsFFECollColl( G ) then return fail; fi;
+  if not IsFFECollCollColl( G ) then return fail; fi;
   if WALL_KnownTrue( IsNaturalGL, G ) or WALL_KnownTrue( IsNaturalSL, G ) then
     return WallClassicalForm( "L", DimensionOfMatrixGroup( G ), DefaultFieldOfMatrixGroup( G ) );
   fi;
