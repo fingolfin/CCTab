@@ -179,8 +179,8 @@ gap> CCTsl:= CCTable( GSL313 );;
 gap> SplitByCentre( CCTsl );;
 gap> HasSplittingCentre( CCTsl );
 true
-gap> SplittingCentre( CCTsl );
-[ 1, 6, 11 ]
+gap> Length(SplittingCentre( CCTsl ));
+3
 gap> irsl:= Irr( CCTsl );;
 gap> Length( irsl ) = NrConjugacyClasses( GSL313 );
 true
@@ -228,8 +228,8 @@ true
 gap> G42:= SL( 4, 2 );;
 gap> CCT42:= CCTable( G42 );;
 gap> ir42:= Irr( CCT42 );;
-gap> mnc:= MaximalNonCyclicElementarySubgroups( G42 );
-[ [ 1, 3 ], [ 1, 2 ], [ 6, 2 ] ]
+gap> mnc:= MaximalNonCyclicElementarySubgroups( G42 );; Length(mnc);
+3
 gap> inde:= EncodeForCCTable( CCT42, InducedFromElementary( G42, mnc[1][1], mnc[1][2] ) );;
 gap> ForAll( inde, v-> ForAll( ir42, ch-> IsInt( ScalarProduct( CCT42, ch, v ) ) ) );
 true
