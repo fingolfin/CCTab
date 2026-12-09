@@ -9,7 +9,7 @@ The automatic variant is based on Brauer's characterization of
 generalized characters and uses induction from p-elementary subgroups
 C x P (C cyclic p'-group and P a p-group) and LLL-reduction.
 
-This is explained in the article:
+Such an approach is explained in the article:
 
         W. R. Unger, Computing the character table of a finite group,
         Journal of Symbolic Computation 41 (2006), p. 847–862.
@@ -25,6 +25,16 @@ which was supervised by the author of this package:
         Ulli Kehrle, Character tables by Unger's algorithm and 
         identification of conjugacy classes, Master Thesis, RWTH Aachen,
         2022.
+
+The strategy used in CCTab now diverges in various ways from Unger's
+description. This will be documented in a separate article.
+
+A bottleneck for these algorithms (and also for the Dixon-Schneider
+algorithm for character tables) is the determination of conjugacy classes
+and the fast recognition of the conjugacy class of an element. In CCTab
+We will collect useful information and code to deal with conjugacy classes
+of some series of groups. The current version includes such information
+for certain series of classical groups. 
 
 ## Installing and loading the package
 

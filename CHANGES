@@ -2,6 +2,21 @@
 
 Changes 0.3 -> 0.4:
 
+- added code for efficient handling of conjugacy classes of certain series
+  of classical groups (more series will be added later):  GU(n,r) (all r), 
+  Sp(2m,q), GO(2m+1,q), GO^±(2m,q) (all q), their subgroups  SO  and  Ω, 
+  SU(n,r), the conformal groups for all forms, Spin(2m+1, q), Spin^±(2m,q)
+  (q odd).
+- cleaned up license statements
+- fixed an overflow problem in communication with FLINT programs
+- fixed SplitByCentre (when called later)
+- fixed wrong methods for matrix groups over non-fields
+- fixed a bug in CCTScalarProductInternal2
+- various cleanup: typos, local and temporary variables, comments, ...
+- improved some method installation interacting with GAP library
+- improved handling of compiler flags
+- added a parallelized FLINT version of the GAP function DoNFIM
+
 
 Initial release 0.3:
 
