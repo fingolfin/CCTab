@@ -89,7 +89,7 @@ DeclareGlobalName( "WallConformalClassSize" );
 ##  Spin groups (q odd)
 #############################################################################
 DeclareGlobalName( "WallSpinGroup" );
-DeclareGlobalName( "Spin" );
+#DeclareGlobalName( "Spin" );
 DeclareAttribute( "HomomorphismToOmega", IsGroup );
 DeclareAttribute( "WallSpinData", IsGroup, "mutable" );
 DeclareGlobalName( "WALL_SpinGammaH" );

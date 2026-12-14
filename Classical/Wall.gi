@@ -4924,7 +4924,7 @@ end );
 ##  <Description>
 ##  For an orthogonal group <A>G</A> <M>= GO(2m+1,q)</M> with even <M>q</M>
 ##  (or a form record of such a group), returns the isomorphism onto
-##  <M>Sp(2m,q)</M> induced on <M>V/\mathrm{Rad}(B)</M>, where <M>B</M> is the
+##  <M>Sp(2m,q)</M> induced on <M>V/\textrm{Rad}(B)</M>, where <M>B</M> is the
 ##  polar form. Images and preimages are computed with <M>O(n^2)</M> field
 ##  operations. All class functions for such a form record delegate to
 ##  <M>Sp(2m,q)</M> through this isomorphism; the invariants are those of the
@@ -5151,10 +5151,10 @@ end );
 ##  <ManSection>
 ##  <Func Name="WallSpinGroup" Arg="[e, ]m, q" Label="for type, dimension, q"/>
 ##  <Func Name="WallSpinGroup" Arg="f" Label="for an orthogonal form"/>
-##  <Func Name="Spin" Arg="[e, ]m, q"/>
+##  <!--<Func Name="Spin" Arg="[e, ]m, q"/>-->
 ##  <Returns>a matrix group</Returns>
 ##  <Description>
-##  returns the spin group <M>\mathrm{Spin}^{e}(m,q)</M>, <M>q</M> odd,
+##  returns the spin group <M>\textrm{Spin}^{e}(m,q)</M>, <M>q</M> odd,
 ##  <M>m \geq 3</M> (<A>e</A> <M>= \pm 1</M> for even <A>m</A>, omitted or <M>0</M>
 ##  for odd <A>m</A>), as a group of <M>2^{\lfloor m/2\rfloor} \times
 ##  2^{\lfloor m/2\rfloor}</M> matrices over <M>GF(q)</M>, realized on the
@@ -5229,7 +5229,7 @@ BindGlobal( "WallSpinGroup", function( arg )
   return S;
 end );
 
-BindGlobal( "Spin", function( arg ) return CallFuncList( WallSpinGroup, arg ); end );
+#BindGlobal( "Spin", function( arg ) return CallFuncList( WallSpinGroup, arg ); end );
 
 InstallMethod( \in, "for a matrix and a spin group", IsElmsColls,
   [ IsMatrix, IsGroup and HasWallSpinData ], SUM_FLAGS,
@@ -5241,7 +5241,8 @@ InstallMethod( \in, "for a matrix and a spin group", IsElmsColls,
 ##  <Attr Name="HomomorphismToOmega" Arg="S"/>
 ##  <Returns>a group homomorphism</Returns>
 ##  <Description>
-##  for a group <A>S</A> returned by <Ref Func="Spin"/>, the covering
+##  for a group <A>S</A> returned by <Ref Oper="WallSpinGroup" 
+##  Label="for type, dimension, q"/>, the covering
 ##  homomorphism <M>S \to \Omega</M> onto GAP's
 ##  <C>Omega(</C><A>e</A><C>,</C><A>m</A><C>,</C><A>q</A><C>)</C>, with kernel
 ##  <M>\{\pm 1\}</M>. <C>Image</C> is computed from the conjugation action on
